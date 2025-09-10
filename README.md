@@ -159,15 +159,6 @@ Handles **AI API interaction** using HttpClient + Gson.
 
 ---
 
-## 🚀 Future Improvements
-
-* Add a **Java Swing GUI** for better user experience.
-* Add **doctor login system** for patient management.
-* Export patient history to **PDF reports**.
-* Add **error handling & input validation**.
-
----
-
 ## 📧 Contact
 
 Created by **[SarhanCoderOfTheCentury](https://github.com/SarhanCoderOfTheCentury)**.
