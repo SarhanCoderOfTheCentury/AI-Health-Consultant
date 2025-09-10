@@ -1,12 +1,8 @@
-Awesome, Sarhan ⚡ This project is turning into something really solid. Below is a **professional and detailed README.md** draft for your **AI Health Consultant Java Project**, including installation, required libraries, and explanations of classes & methods.
-
----
-
 # 🏥 AI Health Consultant (Java + MySQL + AI API)
 
 ## 📌 Description
 
-This project is a **Java-based health consultancy system** that integrates with **AI (via OpenRouter API)** to provide simple medical advice.
+This project is a **Java-based health consultancy system** (my 2nd Semester OOP Project) that integrates with **AI (via OpenRouter API)** to provide simple medical advice.
 It allows you to:
 
 * **Register patients**
@@ -177,6 +173,4 @@ Handles **AI API interaction** using HttpClient + Gson.
 Created by **[SarhanCoderOfTheCentury](https://github.com/SarhanCoderOfTheCentury)**.
 Feel free to fork, improve, and contribute!
 
----
 
-⚡ Would you like me to also write a **ready `.gitignore` file** for this Java project (so your `lib/`, compiled `.class` files, and sensitive stuff like API keys aren’t pushed to GitHub)?
